@@ -6,7 +6,7 @@ KT Cloud TechUp 과정에서 세 번의 팀 프로젝트를 거치며 데이터 
 
 지금은 `LangGraph`, `FastAPI`, `React`, `SwiftUI`를 활용해 주변에서 필요로 하는 서비스를 직접 만들고 있습니다.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-donghoon.vercel.app-2F82A6?style=for-the-badge)](https://donghoon.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-donghoon.vercel.app-F47321?style=for-the-badge)](https://donghoon.vercel.app)
 
 ## 핵심 역량
 
@@ -33,14 +33,15 @@ KT Cloud TechUp 과정에서 세 번의 팀 프로젝트를 거치며 데이터 
 
 ### 1. Playball · 야구 예매 AI 방어
 - 기간: 2026.01 ~ 2026.04
-- 팀: 14명 (AI 파트 2명)
-- 역할: 사후 분석 파이프라인, 저장 구조, 정책 적용 안전장치
+- 팀: 15명 (AI 파트 2명)
+- 역할: AI 방어 시스템 설계와 구현 (실시간 판단, 사후 검토, 저장 구조, 정책 안전장치)
 - 핵심 기술: Python, FastAPI, LangGraph, ClickHouse, PostgreSQL, Redis
 - 주요 내용
   - 애매하게 처리된 세션을 다시 검토하는 6단계 파이프라인 구현
   - 정책 조회 실패 시 차단 처리, 5 → 20 → 50 → 100% 단계 적용
 - **성과**: 실무통합프로젝트 **대상**
-- GitHub: [AI 방어 서버](https://github.com/goorm-gongbang/201-goormgb-ai) · [전체 프로젝트](https://github.com/goorm-gongbang) · [문서](https://docs.playball.one)
+
+[![AI 방어 서버](https://img.shields.io/badge/AI%20%EB%B0%A9%EC%96%B4%20%EC%84%9C%EB%B2%84-1F2937?style=for-the-badge&logo=github&logoColor=white)](https://github.com/goorm-gongbang/201-goormgb-ai) [![전체 프로젝트](https://img.shields.io/badge/%EC%A0%84%EC%B2%B4%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-1F2937?style=for-the-badge&logo=github&logoColor=white)](https://github.com/goorm-gongbang) [![문서](https://img.shields.io/badge/%EB%AC%B8%EC%84%9C-8EA8C3?style=for-the-badge)](https://docs.playball.one)
 
 ### 2. CRM 메시지 생성
 - 기간: 2025.11 ~ 2026.01
@@ -50,7 +51,8 @@ KT Cloud TechUp 과정에서 세 번의 팀 프로젝트를 거치며 데이터 
 - 주요 내용
   - 페르소나, 채널, 캠페인 선택 화면과 결과·이력 화면 구현
 - **성과**: 대상 선택부터 메시지 확인·생성 이력까지 이어지는 화면 완성
-- GitHub: [CRM 메시지 생성기](https://github.com/wkdwlgus/crm-message-generator)
+
+[![CRM 메시지 생성기](https://img.shields.io/badge/CRM%20%EB%A9%94%EC%8B%9C%EC%A7%80%20%EC%83%9D%EC%84%B1%EA%B8%B0-1F2937?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wkdwlgus/crm-message-generator)
 
 ### 3. 키즈 액티비티 가이드 챗봇
 - 기간: 2025.10 ~ 2025.11
@@ -61,7 +63,8 @@ KT Cloud TechUp 과정에서 세 번의 팀 프로젝트를 거치며 데이터 
   - 공공데이터 수집·정제, 자연어 문서화, Vector DB 구축
   - Docker Compose 구성
 - **성과**: 약 3만 개 시설 검색 데이터 구축 (팀 기준)
-- GitHub: [키즈 챗봇 서비스](https://github.com/wkdwlgus/kids-chatbot-service)
+
+[![키즈 챗봇 서비스](https://img.shields.io/badge/%ED%82%A4%EC%A6%88%20%EC%B1%97%EB%B4%87%20%EC%84%9C%EB%B9%84%EC%8A%A4-1F2937?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wkdwlgus/kids-chatbot-service)
 
 ### 4. iPraise · 말씀과 묵상으로 찾는 찬양
 - 기간: 2026.05 ~ 2026.06
@@ -71,7 +74,8 @@ KT Cloud TechUp 과정에서 세 번의 팀 프로젝트를 거치며 데이터 
   - 2,128곡 분석 데이터와 하이브리드 검색 구현
   - DB 조회 병렬화로 평균 응답 4.83초 → 3.24초 단축 (로컬 측정)
 - **성과**: 서비스 배포 및 응답 속도 개선
-- 서비스: [ipraise.kr](https://ipraise.kr)
+
+[![ipraise.kr](https://img.shields.io/badge/ipraise.kr-8EA8C3?style=for-the-badge)](https://ipraise.kr)
 
 ### 5. 수능 영어 지문의 언어적 복잡성 분석
 - 기간: 2026년 2학기
@@ -81,7 +85,8 @@ KT Cloud TechUp 과정에서 세 번의 팀 프로젝트를 거치며 데이터 
 - 주요 내용
   - 수능 140개, CLEAR 2,304개, 모의고사 395개 지문의 가독성·어휘·통사 지표 비교
 - **성과**: 수능 영어의 난도가 다양한 어휘와 절 중심 구조에서 드러남을 확인
-- 상세: [프로젝트 페이지](https://donghoon.vercel.app/csat.html) · [발표자료](https://donghoon.vercel.app/files/csat-clear-slides.pdf)
+
+[![프로젝트 페이지](https://img.shields.io/badge/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%ED%8E%98%EC%9D%B4%EC%A7%80-8EA8C3?style=for-the-badge)](https://donghoon.vercel.app/csat.html) [![발표자료](https://img.shields.io/badge/%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C-F47321?style=for-the-badge)](https://donghoon.vercel.app/files/csat-clear-slides.pdf)
 
 ## 🏆 Awards & Education
 
