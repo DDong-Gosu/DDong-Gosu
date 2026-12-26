@@ -35,35 +35,53 @@ KT Cloud TechUp 과정에서 세 번의 팀 프로젝트를 거치며 데이터 
 - 기간: 2026.01 ~ 2026.04
 - 팀: 14명 (AI 파트 2명)
 - 역할: 사후 분석 파이프라인, 저장 구조, 정책 적용 안전장치
+- 핵심 기술: Python, FastAPI, LangGraph, ClickHouse, PostgreSQL, Redis
 - 주요 내용
   - 애매하게 처리된 세션을 다시 검토하는 6단계 파이프라인 구현
   - 정책 조회 실패 시 차단 처리, 5 → 20 → 50 → 100% 단계 적용
+- **성과**: 실무통합프로젝트 **대상**
 - GitHub: [AI 방어 서버](https://github.com/goorm-gongbang/201-goormgb-ai) · [전체 프로젝트](https://github.com/goorm-gongbang) · [문서](https://docs.playball.one)
 
 ### 2. CRM 메시지 생성
 - 기간: 2025.11 ~ 2026.01
 - 팀: 6명
 - 역할: 프론트엔드, 메시지 API 일부
+- 핵심 기술: React, TypeScript, FastAPI, LangGraph
 - 주요 내용
   - 페르소나, 채널, 캠페인 선택 화면과 결과·이력 화면 구현
+- **성과**: 대상 선택부터 메시지 확인·생성 이력까지 이어지는 화면 완성
 - GitHub: [CRM 메시지 생성기](https://github.com/wkdwlgus/crm-message-generator)
 
 ### 3. 키즈 액티비티 가이드 챗봇
 - 기간: 2025.10 ~ 2025.11
 - 팀: 4명
 - 역할: DB와 검색
+- 핵심 기술: Python, LangChain, ChromaDB, Docker
 - 주요 내용
   - 공공데이터 수집·정제, 자연어 문서화, Vector DB 구축
   - Docker Compose 구성
+- **성과**: 약 3만 개 시설 검색 데이터 구축 (팀 기준)
 - GitHub: [키즈 챗봇 서비스](https://github.com/wkdwlgus/kids-chatbot-service)
 
 ### 4. iPraise · 말씀과 묵상으로 찾는 찬양
 - 기간: 2026.05 ~ 2026.06
 - 개인 프로젝트
+- 핵심 기술: Python, Supabase, OpenAI, React
 - 주요 내용
   - 2,128곡 분석 데이터와 하이브리드 검색 구현
   - DB 조회 병렬화로 평균 응답 4.83초 → 3.24초 단축 (로컬 측정)
+- **성과**: 서비스 배포 및 응답 속도 개선
 - 서비스: [ipraise.kr](https://ipraise.kr)
+
+### 5. 수능 영어 지문의 언어적 복잡성 분석
+- 기간: 2026년 2학기
+- 형태: 경희대 「언어분석을 위한 프로그래밍」 팀 프로젝트 (2명)
+- 역할: 지문 수집·정리, 전처리와 분석 코드 작성
+- 핵심 기술: Python, Google Colab, pandas, spaCy, TAASSC
+- 주요 내용
+  - 수능 140개, CLEAR 2,304개, 모의고사 395개 지문의 가독성·어휘·통사 지표 비교
+- **성과**: 수능 영어의 난도가 다양한 어휘와 절 중심 구조에서 드러남을 확인
+- 상세: [프로젝트 페이지](https://donghoon.vercel.app/csat.html) · [발표자료](https://donghoon.vercel.app/files/csat-clear-slides.pdf)
 
 ## 🏆 Awards & Education
 
