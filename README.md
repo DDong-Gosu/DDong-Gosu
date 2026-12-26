@@ -29,12 +29,6 @@ KT Cloud TechUp 과정에서 세 번의 팀 프로젝트를 거치며 데이터 
 ### ☁️ Platform
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-## 현재 확장 중인 영역
-
-- 직접 겪은 필요에서 출발하는 **개인 서비스 기획과 운영**
-- 모델 호출 이후의 **검증, 기록, 복구 구조**
-- 언어 전공을 살린 **검색과 학습 서비스**
-
 ## 핵심 프로젝트
 
 ### 1. Playball · 야구 예매 AI 방어
@@ -44,7 +38,6 @@ KT Cloud TechUp 과정에서 세 번의 팀 프로젝트를 거치며 데이터 
 - 주요 내용
   - 애매하게 처리된 세션을 다시 검토하는 6단계 파이프라인 구현
   - 정책 조회 실패 시 차단 처리, 5 → 20 → 50 → 100% 단계 적용
-  - AI 저장소 PR 40건 머지
 - GitHub: [AI 방어 서버](https://github.com/goorm-gongbang/201-goormgb-ai) · [전체 프로젝트](https://github.com/goorm-gongbang) · [문서](https://docs.playball.one)
 
 ### 2. CRM 메시지 생성
@@ -69,7 +62,7 @@ KT Cloud TechUp 과정에서 세 번의 팀 프로젝트를 거치며 데이터 
 - 개인 프로젝트
 - 주요 내용
   - 2,128곡 분석 데이터와 하이브리드 검색 구현
-  - DB 조회 병렬화로 평균 응답 4.83초 → 3.24초 단축 (로컬 계측)
+  - DB 조회 병렬화로 평균 응답 4.83초 → 3.24초 단축 (로컬 측정)
 - 서비스: [ipraise.kr](https://ipraise.kr)
 
 ## 🏆 Awards & Education
